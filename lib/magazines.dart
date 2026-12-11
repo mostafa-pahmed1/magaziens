@@ -79,15 +79,15 @@ class Magazines extends StatelessWidget {
             Row(
               children: [
                 PhotoWidget(
-                  photo: "asset/images/Cars.png",
-                  title: "مجلة السيارات",
-                  textHorizontal: 31,
-                ),
-
-                PhotoWidget(
                   photo: "asset/images/Economy.png",
                   title: "مجلة الاقتصاد",
                   textHorizontal: 34,
+                ),
+
+                PhotoWidget(
+                  photo: "asset/images/Cars.png",
+                  title: "مجلة السيارات",
+                  textHorizontal: 31,
                 ),
               ],
             ),
