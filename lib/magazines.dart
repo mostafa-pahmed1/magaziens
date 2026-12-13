@@ -32,21 +32,6 @@ class Magazines extends StatelessWidget {
             Row(
               children: [
                 PhotoWidget(
-                  photo: "asset/images/Tourism.png",
-                  title: "مجلة السياحة",
-                  textHorizontal: 35,
-                ),
-
-                PhotoWidget(
-                  photo: "asset/images/Sports.png",
-                  title: "مجلة الرياضة",
-                  textHorizontal: 35,
-                ),
-              ],
-            ),
-            Row(
-              children: [
-                PhotoWidget(
                   photo: "asset/images/Ai.png",
                   title: "مجلة التكنولوجيا",
                   textHorizontal: 27,
@@ -63,15 +48,15 @@ class Magazines extends StatelessWidget {
             Row(
               children: [
                 PhotoWidget(
-                  photo: "asset/images/Economy.png",
-                  title: "مجلة الاقتصاد",
-                  textHorizontal: 34,
+                  photo: "asset/images/Tourism.png",
+                  title: "مجلة السياحة",
+                  textHorizontal: 35,
                 ),
 
                 PhotoWidget(
-                  photo: "asset/images/Cars.png",
-                  title: "مجلة السيارات",
-                  textHorizontal: 31,
+                  photo: "asset/images/Sports.png",
+                  title: "مجلة الرياضة",
+                  textHorizontal: 35,
                 ),
               ],
             ),
@@ -90,6 +75,22 @@ class Magazines extends StatelessWidget {
                 ),
               ],
             ),
+
+            Row(
+              children: [
+                PhotoWidget(
+                  photo: "asset/images/Cars.png",
+                  title: "مجلة السيارات",
+                  textHorizontal: 31,
+                ),
+                PhotoWidget(
+                  photo: "asset/images/Economy.png",
+                  title: "مجلة الاقتصاد",
+                  textHorizontal: 34,
+                ),
+              ],
+            ),
+
             Row(
               children: [
                 PhotoWidget(
